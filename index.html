@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Physics Graduate | Astrophysics &amp; Computational Physics">
 
 <title>Enes Yakut</title>
 <style>
@@ -30,12 +31,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./theme/orbit.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -45,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d31a0c91b01e363be7b7a36e602e2c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -102,21 +103,59 @@ ul.task-list li input[type="checkbox"] {
 }
 </script>
 
+<script>
+(() => {
+  const root = document.documentElement;
+  const system = window.matchMedia('(prefers-color-scheme: dark)');
+  let stored;
+  try { stored = localStorage.getItem('ey-appearance'); } catch {}
+  function apply(dark) {
+    root.dataset.appearance = dark ? 'dark' : 'light';
+    const button = document.getElementById('appearance');
+    if (!button) return;
+    button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    button.title = button.getAttribute('aria-label');
+    button.innerHTML = '<i aria-hidden="true" class="bi bi-' + (dark ? 'sun' : 'moon') + '"></i>';
+  }
+  apply(stored ? stored === 'dark' : system.matches);
+  system.addEventListener('change', e => { if (!stored) apply(e.matches); });
+  document.addEventListener('DOMContentLoaded', () => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.id = 'appearance';
+    document.querySelector('.navbar-container').append(button);
+    apply(root.dataset.appearance === 'dark');
+    button.addEventListener('click', () => {
+      stored = root.dataset.appearance === 'dark' ? 'light' : 'dark';
+      apply(stored === 'dark');
+      try { localStorage.setItem('ey-appearance', stored); } catch {}
+    });
+  });
+})();
+</script>
 
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Enes Yakut">
 <meta property="og:description" content="Physics Graduate | Astrophysics &amp; Computational Physics">
+<meta property="og:image" content="https://enesykt.github.io/enesyakut-profile.jpg">
 <meta property="og:site_name" content="Enes Yakut">
+<meta property="og:image:alt" content="Enes Yakut">
+<meta property="og:image:height" content="742">
+<meta property="og:image:width" content="742">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed home quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./theme/orbit.svg" alt="Enes Yakut home" class="navbar-logo light-content">
+    <img src="./theme/orbit.svg" alt="Enes Yakut home" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Enes Yakut</span>
     </a>
@@ -143,23 +182,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Notes</span></a>
   </li>  
 </ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:enessyakut@outlook.com"> <i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/enesyakutt"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/enesykt"> <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
@@ -173,72 +195,61 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-trestles column-page">
-  <div class="about-entity">
-    <img src="enesyakut-profile.jpg" class="about-image
-  round " style="height: 12em; width: 12em;">
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Enes Yakut</h1>
-<p class="subtitle lead">Physics Graduate | Astrophysics &amp; Computational Physics</p>
+<main class="content page-columns page-full column-body" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+
+
+
+
+<div class="sky column-screen">
+<canvas id="disk" aria-hidden="true">
+</canvas>
+<script defer="" src="theme/disk.js"></script>
+<div class="identity">
+<p><img class="portrait" src="enesyakut-profile.jpg" width="174" height="174" alt="Enes Yakut"></p>
+<div class="profile">
+<p><span class="degree">Physics Graduate</span></p>
+<section id="enes-yakut" class="level1 unlisted unnumbered">
+<h1 class="unlisted unnumbered">Enes Yakut</h1>
+<p><span class="field">Astrophysics &amp; Computational Physics</span></p>
+<div class="actions">
+<p><a href="mailto:enessyakut@outlook.com"><i class="bi bi-envelope" aria-hidden="true"></i> Email</a> <a href="https://www.linkedin.com/in/enesyakutt"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a> <a href="https://github.com/enesykt"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a></p>
 </div>
-<div class="quarto-title-meta column-page">
-  </div>
-</header>
-    <div class="about-links">
-  <a href="mailto:enessyakut@outlook.com" class="about-link" rel="" target="">
-    <i class="bi bi-envelope"></i>
-     <span class="about-link-text">Email</span>
-  </a>
-  <a href="https://www.linkedin.com/in/enesyakutt" class="about-link" rel="" target="">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">LinkedIn</span>
-  </a>
-  <a href="https://github.com/enesykt" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-  <a href="/cv.html" class="about-link" rel="" target="">
-    <i class="bi bi-file-earmark-text"></i>
-     <span class="about-link-text">CV</span>
-  </a>
-  <a href="/research.html" class="about-link" rel="" target="">
-    <i class="bi bi-telescope"></i>
-     <span class="about-link-text">Research</span>
-  </a>
+</section>
 </div>
-  </div>
-  <div class="about-contents"><main class="content column-page" id="quarto-document-content" tabindex="-1">
-<section id="about-me" class="level2">
+</div>
+</div>
+<div class="home-grid column-screen-inset">
+<section id="about-me" class="level2 bio">
 <h2 data-anchor-id="about-me">About Me</h2>
 <p>Hi! I am a physics graduate from <strong>Ege University</strong> (2026), preparing to start my M.S. studies in Physics. My primary work focuses on <strong>time-domain astrophysics and computational physics</strong>, particularly high-energy variability, astrophysical data analysis, and numerical modeling.</p>
 <p>Over the past two years, I have worked on extracting and validating signals from noisy astronomical time-series data. With <strong>Dr.&nbsp;Tansu Daylan</strong> (Washington University in St.&nbsp;Louis), I analyze TESS light curves to refine exoplanet transit parameters across catalog-scale samples. In collaboration with <strong>Prof.&nbsp;Ersin Göğüş</strong> (Sabancı University), I study quasi-periodic oscillations (QPOs) in accretion-driven systems like the classical nova V1405 Cas using TESS photometry, as well as searching for QPO signatures in gamma-ray bursts with Fermi/GBM data.</p>
 <p>Alongside astrophysics, I completed my undergraduate thesis in computational condensed matter physics with <strong>Prof.&nbsp;Alev Devrim Güçlü</strong> (İzmir Institute of Technology) and <strong>Dr.&nbsp;Emir Haliki</strong> (Ege University), modeling Nagaoka ferromagnetism and graphene quantum dots from first principles. Earlier during my undergraduate studies, I also spent about a year and a half working with <strong>Physics-Informed Neural Networks (PINNs)</strong> to study the <strong>Casimir effect in curved spacetime</strong>, and I continue to have a strong interest in <strong>Quantum Field Theory (QFT)</strong>, especially its mathematical foundations.</p>
-<hr>
-<section id="research-interests" class="level3">
-<h3 data-anchor-id="research-interests">Research Interests</h3>
-<ul>
-<li><strong>Time-Domain &amp; High-Energy Astrophysics:</strong> Quasi-periodic oscillations (QPOs), gamma-ray bursts (GRBs), cataclysmic variables, and accretion-driven variability</li>
-<li><strong>Exoplanet Photometry:</strong> Transit light curve modeling, detrending pipelines, and catalog-scale parameter validation (TESS)</li>
-<li><strong>Quantum Field Theory &amp; Mathematical Physics:</strong> Mathematical structure of QFT, quantum effects in curved spacetime, and the Casimir effect</li>
-<li><strong>Scientific Computing &amp; Machine Learning in Physics:</strong> Physics-Informed Neural Networks (PINNs), time-series analysis, power spectral modeling, Gaussian Processes, and numerical simulations</li>
-</ul>
-<p>💬 <strong>Open to Discussion:</strong> Whether you have questions, want to exchange ideas, or just want to chat about any of the topics above - from TESS light curves and QPOs to tight-binding models, PINNs, or the mathematical side of QFT - feel free to reach out anytime at <a href="mailto:enessyakut@outlook.com">enessyakut@outlook.com</a>.</p>
-<hr>
+<p><a href="./research.html" class="more">View Research <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a> <a href="./cv.html" class="more">View CV <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></p>
 </section>
-<section id="education" class="level3">
-<h3 data-anchor-id="education">Education</h3>
+<section id="research-interests" class="level2 interests">
+<h2 data-anchor-id="research-interests">Research Interests</h2>
+<ul>
+<li><i class="bi bi-activity" aria-hidden="true"></i> <strong>Time-Domain &amp; High-Energy Astrophysics</strong> Quasi-periodic oscillations (QPOs), gamma-ray bursts (GRBs), cataclysmic variables, and accretion-driven variability</li>
+<li><i class="bi bi-globe" aria-hidden="true"></i> <strong>Exoplanet Photometry</strong> Transit light curve modeling, detrending pipelines, and catalog-scale parameter validation (TESS)</li>
+<li><i class="bi bi-infinity" aria-hidden="true"></i> <strong>Quantum Field Theory &amp; Mathematical Physics</strong> Mathematical structure of QFT, quantum effects in curved spacetime, and the Casimir effect</li>
+<li><i class="bi bi-cpu" aria-hidden="true"></i> <strong>Scientific Computing &amp; Machine Learning in Physics</strong> Physics-Informed Neural Networks (PINNs), time-series analysis, power spectral modeling, Gaussian Processes, and numerical simulations</li>
+</ul>
+</section>
+<section id="education" class="level2 education">
+<h2 data-anchor-id="education">Education</h2>
 <ul>
 <li><strong>B.S. in Physics</strong> - Ege University, İzmir, Turkey <em>(2021 - 2026)</em><br>
 CGPA: 3.24 / 4.00</li>
 </ul>
-
-
 </section>
-</section>
-</main></div>
+<div class="discussion">
+<p>💬 <strong>Open to Discussion:</strong> Whether you have questions, want to exchange ideas, or just want to chat about any of the topics above - from TESS light curves and QPOs to tight-binding models, PINNs, or the mathematical side of QFT - feel free to reach out anytime at <a href="mailto:enessyakut@outlook.com">enessyakut@outlook.com</a>.</p>
 </div>
- <!-- /main -->
+</div>
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
@@ -715,8 +726,8 @@ CGPA: 3.24 / 4.00</li>
 <p>© 2026 Enes Yakut</p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+<p><a href="mailto:enessyakut@outlook.com">Email</a> · <a href="https://www.linkedin.com/in/enesyakutt">LinkedIn</a> · <a href="https://github.com/enesykt">GitHub</a></p>
+</div>
     <div class="nav-footer-right">
 <p>Built with <a href="https://quarto.org/">Quarto</a></p>
 </div>

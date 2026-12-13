@@ -1,45 +1,17 @@
 [
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research & Projects",
-    "section": "",
-    "text": "💬 I am always happy to talk about any of the projects below, as well as broader topics like Quantum Field Theory (especially its mathematical foundations) and Physics-Informed Neural Networks. If you have questions or want to discuss ideas, feel free to email me at enessyakut@outlook.com."
-  },
-  {
-    "objectID": "research.html#astrophysics",
-    "href": "research.html#astrophysics",
-    "title": "Research & Projects",
-    "section": "Astrophysics",
-    "text": "Astrophysics\n\nSearch for Quasi-Periodic Oscillations in Gamma-Ray Bursts\n\nSep. 2026 - Present | Supervisor: Prof. Ersin Göğüş (Sabancı University)\n\nI analyze Fermi/GBM light curves across different time intervals and energy bands to search for candidate quasi-periodic oscillations (QPOs) in gamma-ray bursts.\n\nModeling power spectra using power-law continua and Lorentzian profiles with Python and Stingray.\nUsing Gaussian Process modeling to characterize stochastic background variability and test whether candidate signals remain significant after accounting for analysis choices and multiple trials.\nChecking the energy dependence of candidate features and comparing findings with published studies.\n\nFermi/GBM Stingray Gaussian Processes High-Energy Astrophysics\n\n\nQuasi-Periodic Oscillation Analysis of V1405 Cas Using TESS Photometry\n\nOct. 2025 - Present | Supervisor: Prof. Ersin Göğüş (Sabancı University)\n\nI study how oscillatory signals evolve in V1405 Cas (a classical nova and cataclysmic variable) as the system relaxes following an outburst.\n\nExtended previous studies by identifying and adding two new post-outburst TESS sectors, increasing the time baseline for tracking variability.\nComparing pre-outburst and post-outburst power spectra sector by sector, fitting Gaussian and Lorentzian models to candidate QPO features.\nEstimating detection significance and upper limits during phases where signals are weak, separating real accretion-driven variability from instrumental or pipeline artifacts.\n\nTESS Photometry Cataclysmic Variables Power Spectral Analysis\n\n\nExoplanet Light Curve Formation and Calibration with TESS Photometry\n\nJan. 2024 - Present | Supervisor: Asst. Prof. Tansu Daylan (Washington University in St. Louis / @AstroMusers)\n\nA long-term project focused on catalog-scale transit analysis of confirmed and candidate exoplanet targets observed by TESS.\n\nBuilt reproducible Python pipelines to clean, detrend, normalize, and phase-fold TESS-SPOC and QLP light curves.\nApplied Box Least Squares (BLS) periodograms to recover orbital periods, transit durations, and transit depths.\nSystematically compared recovered parameters against ExoFOP-TESS and literature catalogs, diagnosing discrepancies caused by detrending artifacts, period aliases, or depth dilution.\nCurrently calculating expected timing precision limits from finite light-curve baselines as part of a manuscript in preparation.\n\nExoplanets TESS Box Least Squares Time-Series Pipelines"
-  },
-  {
-    "objectID": "research.html#condensed-matter-quantum-systems-field-theory",
-    "href": "research.html#condensed-matter-quantum-systems-field-theory",
-    "title": "Research & Projects",
-    "section": "Condensed Matter, Quantum Systems & Field Theory",
-    "text": "Condensed Matter, Quantum Systems & Field Theory\n\nConnectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices (Senior Thesis)\n\nDec. 2025 - May 2026 | Supervisors: Prof. Alev Devrim Güçlü (İzmir Institute of Technology) & Asst. Prof. Emir Haliki (Ege University)\n\nFor my undergraduate thesis, I investigated when and how finite honeycomb lattice structures satisfy the connectivity requirements for Nagaoka ferromagnetism.\n\nBuilt triangular and hexagonal honeycomb clusters with varying boundary conditions and zigzag/armchair edges.\nModeled the one-hole Hubbard limit by mapping hole motion and spin configurations onto a connected state graph.\nUsed breadth-first search (BFS) algorithms to test reachability across many-body states under nearest-neighbor hopping and analyze finite-size effects.\n\nSenior Thesis Hubbard Model Graph Algorithms Computational Physics\n\n\nGraphene Quantum Dots - Tight-Binding Modeling (Research Internship)\n\nAug. 2025 - Sep. 2025 | Supervisor: Prof. Alev Devrim Güçlü (İzmir Institute of Technology)\n\nDuring my summer internship at IZTECH, I built tight-binding models from scratch to study the electronic properties of finite graphene structures.\n\nStarted from a six-site benzene-like ring and scaled up to hexagonal and triangular graphene quantum dots with zigzag and armchair edges.\nComputed energy spectra, density of states (DOS), and site-resolved probability densities.\nExtended the model to include next-nearest-neighbor hopping to study symmetry breaking, mid-gap states, and edge localization.\n\nTight-Binding Graphene Quantum Dots Electronic Structure\n\n\nPhysics-Informed Neural Networks (PINNs) & Casimir Effect in Curved Spacetime\n\nUndergraduate Research (~1.5 Years) | Ege University\n\nDuring my undergraduate studies, I spent roughly a year and a half working with Physics-Informed Neural Networks (PINNs) and exploring the Casimir effect in curved spacetime. This work also sparked my ongoing interest in Quantum Field Theory (QFT), particularly its mathematical foundations and geometric aspects.\nPINNs Casimir Effect Curved Spacetime Quantum Field Theory"
-  },
-  {
-    "objectID": "notes/index.html",
-    "href": "notes/index.html",
-    "title": "Physics Notes & Posts",
-    "section": "",
-    "text": "Modeling Power Spectra in QPO Searches\n\n\n\nAstrophysics\n\nTime-Series\n\nNotes\n\n\n\n\nA quick summary of power-law continua and Lorentzian profiles used when searching for quasi-periodic oscillations in light curves.\n\n\n\n\n\n\nNov 4, 2026\n\n\nEnes Yakut\n\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "📧 enessyakut@outlook.com | 🔗 LinkedIn | 💻 GitHub"
+    "text": "enessyakut@outlook.com  LinkedIn  GitHub"
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "Curriculum Vitae",
     "section": "Education",
-    "text": "Education\nBachelor of Science in Physics (Sep. 2021 - June 2026)\nEge University, İzmir, Turkey\n* CGPA: 3.24 / 4.00 * Senior Thesis: Connectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices"
+    "text": "Education\nBachelor of Science in Physics (Sep. 2021 - June 2026)\nEge University, İzmir, Turkey\n\nCGPA: 3.24 / 4.00\nSenior Thesis: Connectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices"
   },
   {
     "objectID": "cv.html#research-experience",
@@ -63,18 +35,60 @@
     "text": "Technical Skills\n\nProgramming & Data Analysis: Python (NumPy, SciPy, Matplotlib, Astropy, Lightkurve, Stingray), Git, LaTeX\nMethods: Photometric time-series analysis, Box Least Squares (BLS), power spectral modeling, Gaussian Processes, Physics-Informed Neural Networks (PINNs), tight-binding simulations, graph traversal algorithms (BFS)\nAstrophysical Datasets: TESS (SPOC, QLP), Fermi/GBM, ExoFOP"
   },
   {
+    "objectID": "notes/index.html",
+    "href": "notes/index.html",
+    "title": "Physics Notes & Posts",
+    "section": "",
+    "text": "Modeling Power Spectra in QPO Searches\n\n\n\nAstrophysics\n\nTime-Series\n\nNotes\n\n\n\n\nA quick summary of power-law continua and Lorentzian profiles used when searching for quasi-periodic oscillations in light curves.\n\n\n\n\n\n\nNov 4, 2026\n\n\nEnes Yakut\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research & Projects",
+    "section": "",
+    "text": "💬 I am always happy to talk about any of the projects below, as well as broader topics like Quantum Field Theory (especially its mathematical foundations) and Physics-Informed Neural Networks. If you have questions or want to discuss ideas, feel free to email me at enessyakut@outlook.com."
+  },
+  {
+    "objectID": "research.html#astrophysics",
+    "href": "research.html#astrophysics",
+    "title": "Research & Projects",
+    "section": "Astrophysics",
+    "text": "Astrophysics\n\nSearch for Quasi-Periodic Oscillations in Gamma-Ray Bursts\n\nSep. 2026 - Present | Supervisor: Prof. Ersin Göğüş (Sabancı University)\n\nI analyze Fermi/GBM light curves across different time intervals and energy bands to search for candidate quasi-periodic oscillations (QPOs) in gamma-ray bursts.\n\nModeling power spectra using power-law continua and Lorentzian profiles with Python and Stingray.\nUsing Gaussian Process modeling to characterize stochastic background variability and test whether candidate signals remain significant after accounting for analysis choices and multiple trials.\nChecking the energy dependence of candidate features and comparing findings with published studies.\n\nFermi/GBM Stingray Gaussian Processes High-Energy Astrophysics\n\n\nQuasi-Periodic Oscillation Analysis of V1405 Cas Using TESS Photometry\n\nOct. 2025 - Present | Supervisor: Prof. Ersin Göğüş (Sabancı University)\n\nI study how oscillatory signals evolve in V1405 Cas (a classical nova and cataclysmic variable) as the system relaxes following an outburst.\n\nExtended previous studies by identifying and adding two new post-outburst TESS sectors, increasing the time baseline for tracking variability.\nComparing pre-outburst and post-outburst power spectra sector by sector, fitting Gaussian and Lorentzian models to candidate QPO features.\nEstimating detection significance and upper limits during phases where signals are weak, separating real accretion-driven variability from instrumental or pipeline artifacts.\n\nTESS Photometry Cataclysmic Variables Power Spectral Analysis\n\n\nExoplanet Light Curve Formation and Calibration with TESS Photometry\n\nJan. 2024 - Present | Supervisor: Asst. Prof. Tansu Daylan (Washington University in St. Louis / @AstroMusers)\n\nA long-term project focused on catalog-scale transit analysis of confirmed and candidate exoplanet targets observed by TESS.\n\nBuilt reproducible Python pipelines to clean, detrend, normalize, and phase-fold TESS-SPOC and QLP light curves.\nApplied Box Least Squares (BLS) periodograms to recover orbital periods, transit durations, and transit depths.\nSystematically compared recovered parameters against ExoFOP-TESS and literature catalogs, diagnosing discrepancies caused by detrending artifacts, period aliases, or depth dilution.\nCurrently calculating expected timing precision limits from finite light-curve baselines as part of a manuscript in preparation.\n\nExoplanets TESS Box Least Squares Time-Series Pipelines"
+  },
+  {
+    "objectID": "research.html#condensed-matter-quantum-systems-field-theory",
+    "href": "research.html#condensed-matter-quantum-systems-field-theory",
+    "title": "Research & Projects",
+    "section": "Condensed Matter, Quantum Systems & Field Theory",
+    "text": "Condensed Matter, Quantum Systems & Field Theory\n\nConnectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices (Senior Thesis)\n\nDec. 2025 - May 2026 | Supervisors: Prof. Alev Devrim Güçlü (İzmir Institute of Technology) & Asst. Prof. Emir Haliki (Ege University)\n\nFor my undergraduate thesis, I investigated when and how finite honeycomb lattice structures satisfy the connectivity requirements for Nagaoka ferromagnetism.\n\nBuilt triangular and hexagonal honeycomb clusters with varying boundary conditions and zigzag/armchair edges.\nModeled the one-hole Hubbard limit by mapping hole motion and spin configurations onto a connected state graph.\nUsed breadth-first search (BFS) algorithms to test reachability across many-body states under nearest-neighbor hopping and analyze finite-size effects.\n\nSenior Thesis Hubbard Model Graph Algorithms Computational Physics\n\n\nGraphene Quantum Dots - Tight-Binding Modeling (Research Internship)\n\nAug. 2025 - Sep. 2025 | Supervisor: Prof. Alev Devrim Güçlü (İzmir Institute of Technology)\n\nDuring my summer internship at IZTECH, I built tight-binding models from scratch to study the electronic properties of finite graphene structures.\n\nStarted from a six-site benzene-like ring and scaled up to hexagonal and triangular graphene quantum dots with zigzag and armchair edges.\nComputed energy spectra, density of states (DOS), and site-resolved probability densities.\nExtended the model to include next-nearest-neighbor hopping to study symmetry breaking, mid-gap states, and edge localization.\n\nTight-Binding Graphene Quantum Dots Electronic Structure\n\n\nPhysics-Informed Neural Networks (PINNs) & Casimir Effect in Curved Spacetime\n\nUndergraduate Research (~1.5 Years) | Ege University\n\nDuring my undergraduate studies, I spent roughly a year and a half working with Physics-Informed Neural Networks (PINNs) and exploring the Casimir effect in curved spacetime. This work also sparked my ongoing interest in Quantum Field Theory (QFT), particularly its mathematical foundations and geometric aspects.\nPINNs Casimir Effect Curved Spacetime Quantum Field Theory"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Enes Yakut",
     "section": "",
-    "text": "Hi! I am a physics graduate from Ege University (2026), preparing to start my M.S. studies in Physics. My primary work focuses on time-domain astrophysics and computational physics, particularly high-energy variability, astrophysical data analysis, and numerical modeling.\nOver the past two years, I have worked on extracting and validating signals from noisy astronomical time-series data. With Dr. Tansu Daylan (Washington University in St. Louis), I analyze TESS light curves to refine exoplanet transit parameters across catalog-scale samples. In collaboration with Prof. Ersin Göğüş (Sabancı University), I study quasi-periodic oscillations (QPOs) in accretion-driven systems like the classical nova V1405 Cas using TESS photometry, as well as searching for QPO signatures in gamma-ray bursts with Fermi/GBM data.\nAlongside astrophysics, I completed my undergraduate thesis in computational condensed matter physics with Prof. Alev Devrim Güçlü (İzmir Institute of Technology) and Dr. Emir Haliki (Ege University), modeling Nagaoka ferromagnetism and graphene quantum dots from first principles. Earlier during my undergraduate studies, I also spent about a year and a half working with Physics-Informed Neural Networks (PINNs) to study the Casimir effect in curved spacetime, and I continue to have a strong interest in Quantum Field Theory (QFT), especially its mathematical foundations.\n\n\n\n\nTime-Domain & High-Energy Astrophysics: Quasi-periodic oscillations (QPOs), gamma-ray bursts (GRBs), cataclysmic variables, and accretion-driven variability\nExoplanet Photometry: Transit light curve modeling, detrending pipelines, and catalog-scale parameter validation (TESS)\nQuantum Field Theory & Mathematical Physics: Mathematical structure of QFT, quantum effects in curved spacetime, and the Casimir effect\nScientific Computing & Machine Learning in Physics: Physics-Informed Neural Networks (PINNs), time-series analysis, power spectral modeling, Gaussian Processes, and numerical simulations\n\n💬 Open to Discussion: Whether you have questions, want to exchange ideas, or just want to chat about any of the topics above - from TESS light curves and QPOs to tight-binding models, PINNs, or the mathematical side of QFT - feel free to reach out anytime at enessyakut@outlook.com.\n\n\n\n\n\nB.S. in Physics - Ege University, İzmir, Turkey (2021 - 2026)\nCGPA: 3.24 / 4.00"
+    "text": "Physics Graduate\n\n\nAstrophysics & Computational Physics\n\n Email  LinkedIn  GitHub"
   },
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
     "title": "Enes Yakut",
-    "section": "",
-    "text": "Hi! I am a physics graduate from Ege University (2026), preparing to start my M.S. studies in Physics. My primary work focuses on time-domain astrophysics and computational physics, particularly high-energy variability, astrophysical data analysis, and numerical modeling.\nOver the past two years, I have worked on extracting and validating signals from noisy astronomical time-series data. With Dr. Tansu Daylan (Washington University in St. Louis), I analyze TESS light curves to refine exoplanet transit parameters across catalog-scale samples. In collaboration with Prof. Ersin Göğüş (Sabancı University), I study quasi-periodic oscillations (QPOs) in accretion-driven systems like the classical nova V1405 Cas using TESS photometry, as well as searching for QPO signatures in gamma-ray bursts with Fermi/GBM data.\nAlongside astrophysics, I completed my undergraduate thesis in computational condensed matter physics with Prof. Alev Devrim Güçlü (İzmir Institute of Technology) and Dr. Emir Haliki (Ege University), modeling Nagaoka ferromagnetism and graphene quantum dots from first principles. Earlier during my undergraduate studies, I also spent about a year and a half working with Physics-Informed Neural Networks (PINNs) to study the Casimir effect in curved spacetime, and I continue to have a strong interest in Quantum Field Theory (QFT), especially its mathematical foundations.\n\n\n\n\nTime-Domain & High-Energy Astrophysics: Quasi-periodic oscillations (QPOs), gamma-ray bursts (GRBs), cataclysmic variables, and accretion-driven variability\nExoplanet Photometry: Transit light curve modeling, detrending pipelines, and catalog-scale parameter validation (TESS)\nQuantum Field Theory & Mathematical Physics: Mathematical structure of QFT, quantum effects in curved spacetime, and the Casimir effect\nScientific Computing & Machine Learning in Physics: Physics-Informed Neural Networks (PINNs), time-series analysis, power spectral modeling, Gaussian Processes, and numerical simulations\n\n💬 Open to Discussion: Whether you have questions, want to exchange ideas, or just want to chat about any of the topics above - from TESS light curves and QPOs to tight-binding models, PINNs, or the mathematical side of QFT - feel free to reach out anytime at enessyakut@outlook.com.\n\n\n\n\n\nB.S. in Physics - Ege University, İzmir, Turkey (2021 - 2026)\nCGPA: 3.24 / 4.00"
+    "section": "About Me",
+    "text": "About Me\nHi! I am a physics graduate from Ege University (2026), preparing to start my M.S. studies in Physics. My primary work focuses on time-domain astrophysics and computational physics, particularly high-energy variability, astrophysical data analysis, and numerical modeling.\nOver the past two years, I have worked on extracting and validating signals from noisy astronomical time-series data. With Dr. Tansu Daylan (Washington University in St. Louis), I analyze TESS light curves to refine exoplanet transit parameters across catalog-scale samples. In collaboration with Prof. Ersin Göğüş (Sabancı University), I study quasi-periodic oscillations (QPOs) in accretion-driven systems like the classical nova V1405 Cas using TESS photometry, as well as searching for QPO signatures in gamma-ray bursts with Fermi/GBM data.\nAlongside astrophysics, I completed my undergraduate thesis in computational condensed matter physics with Prof. Alev Devrim Güçlü (İzmir Institute of Technology) and Dr. Emir Haliki (Ege University), modeling Nagaoka ferromagnetism and graphene quantum dots from first principles. Earlier during my undergraduate studies, I also spent about a year and a half working with Physics-Informed Neural Networks (PINNs) to study the Casimir effect in curved spacetime, and I continue to have a strong interest in Quantum Field Theory (QFT), especially its mathematical foundations.\nView Research  View CV"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Enes Yakut",
+    "section": "Research Interests",
+    "text": "Research Interests\n\n Time-Domain & High-Energy Astrophysics Quasi-periodic oscillations (QPOs), gamma-ray bursts (GRBs), cataclysmic variables, and accretion-driven variability\n Exoplanet Photometry Transit light curve modeling, detrending pipelines, and catalog-scale parameter validation (TESS)\n Quantum Field Theory & Mathematical Physics Mathematical structure of QFT, quantum effects in curved spacetime, and the Casimir effect\n Scientific Computing & Machine Learning in Physics Physics-Informed Neural Networks (PINNs), time-series analysis, power spectral modeling, Gaussian Processes, and numerical simulations"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Enes Yakut",
+    "section": "Education",
+    "text": "Education\n\nB.S. in Physics - Ege University, İzmir, Turkey (2021 - 2026)\nCGPA: 3.24 / 4.00"
   },
   {
     "objectID": "notes/power-spectra-and-lorentzians/index.html",
