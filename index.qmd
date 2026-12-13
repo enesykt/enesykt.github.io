@@ -1,31 +1,38 @@
 ---
-title: "Enes Yakut"
-subtitle: "Physics Graduate | Astrophysics & Computational Physics"
-about:
-  template: trestles
-  image: enesyakut-profile.jpg
-  image-shape: round
-  image-width: 12em
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:enessyakut@outlook.com
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/enesyakutt
-    - icon: github
-      text: GitHub
-      href: https://github.com/enesykt
-    - icon: file-earmark-text
-      text: CV
-      href: cv.qmd
-    - icon: telescope
-      text: Research
-      href: research.qmd
+pagetitle: "Enes Yakut"
+description: "Physics Graduate | Astrophysics & Computational Physics"
 toc: false
 page-layout: full
+anchor-sections: false
+body-classes: home
 ---
 
+::: {.sky .column-screen}
+<canvas id="disk" aria-hidden="true"></canvas>
+<script defer src="theme/disk.js"></script>
+
+::: {.identity}
+<img class="portrait" src="enesyakut-profile.jpg" width="174" height="174" alt="Enes Yakut" />
+
+::: {.profile}
+[Physics Graduate]{.degree}
+
+# Enes Yakut {.unlisted .unnumbered}
+
+[Astrophysics & Computational Physics]{.field}
+
+::: {.actions}
+[<i class="bi bi-envelope" aria-hidden="true"></i> Email](mailto:enessyakut@outlook.com)
+[<i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn](https://www.linkedin.com/in/enesyakutt)
+[<i class="bi bi-github" aria-hidden="true"></i> GitHub](https://github.com/enesykt)
+:::
+:::
+:::
+:::
+
+:::: {.home-grid .column-screen-inset}
+
+::: {.bio}
 ## About Me
 
 Hi! I am a physics graduate from **Ege University** (2026), preparing to start my M.S. studies in Physics. My primary work focuses on **time-domain astrophysics and computational physics**, particularly high-energy variability, astrophysical data analysis, and numerical modeling.
@@ -34,20 +41,27 @@ Over the past two years, I have worked on extracting and validating signals from
 
 Alongside astrophysics, I completed my undergraduate thesis in computational condensed matter physics with **Prof. Alev Devrim Güçlü** (İzmir Institute of Technology) and **Dr. Emir Haliki** (Ege University), modeling Nagaoka ferromagnetism and graphene quantum dots from first principles. Earlier during my undergraduate studies, I also spent about a year and a half working with **Physics-Informed Neural Networks (PINNs)** to study the **Casimir effect in curved spacetime**, and I continue to have a strong interest in **Quantum Field Theory (QFT)**, especially its mathematical foundations.
 
----
+[View Research <i class="bi bi-arrow-up-right" aria-hidden="true"></i>](research.qmd){.more} [View CV <i class="bi bi-arrow-up-right" aria-hidden="true"></i>](cv.qmd){.more}
+:::
 
-### Research Interests
+::: {.interests}
+## Research Interests
 
-* **Time-Domain & High-Energy Astrophysics:** Quasi-periodic oscillations (QPOs), gamma-ray bursts (GRBs), cataclysmic variables, and accretion-driven variability
-* **Exoplanet Photometry:** Transit light curve modeling, detrending pipelines, and catalog-scale parameter validation (TESS)
-* **Quantum Field Theory & Mathematical Physics:** Mathematical structure of QFT, quantum effects in curved spacetime, and the Casimir effect
-* **Scientific Computing & Machine Learning in Physics:** Physics-Informed Neural Networks (PINNs), time-series analysis, power spectral modeling, Gaussian Processes, and numerical simulations
+* <i class="bi bi-activity" aria-hidden="true"></i> **Time-Domain & High-Energy Astrophysics** Quasi-periodic oscillations (QPOs), gamma-ray bursts (GRBs), cataclysmic variables, and accretion-driven variability
+* <i class="bi bi-globe" aria-hidden="true"></i> **Exoplanet Photometry** Transit light curve modeling, detrending pipelines, and catalog-scale parameter validation (TESS)
+* <i class="bi bi-infinity" aria-hidden="true"></i> **Quantum Field Theory & Mathematical Physics** Mathematical structure of QFT, quantum effects in curved spacetime, and the Casimir effect
+* <i class="bi bi-cpu" aria-hidden="true"></i> **Scientific Computing & Machine Learning in Physics** Physics-Informed Neural Networks (PINNs), time-series analysis, power spectral modeling, Gaussian Processes, and numerical simulations
+:::
 
-💬 **Open to Discussion:** Whether you have questions, want to exchange ideas, or just want to chat about any of the topics above - from TESS light curves and QPOs to tight-binding models, PINNs, or the mathematical side of QFT - feel free to reach out anytime at [enessyakut@outlook.com](mailto:enessyakut@outlook.com).
-
----
-
-### Education
+::: {.education}
+## Education
 
 * **B.S. in Physics** - Ege University, İzmir, Turkey *(2021 - 2026)*  
   CGPA: 3.24 / 4.00
+:::
+
+::: {.discussion}
+💬 **Open to Discussion:** Whether you have questions, want to exchange ideas, or just want to chat about any of the topics above - from TESS light curves and QPOs to tight-binding models, PINNs, or the mathematical side of QFT - feel free to reach out anytime at [enessyakut@outlook.com](mailto:enessyakut@outlook.com).
+:::
+
+::::

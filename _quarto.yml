@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: _site
   resources:
+    - theme/disk.js
     - googleb4972029d7765fcd.html
 
 website:
@@ -9,7 +10,11 @@ website:
   site-url: "https://enesykt.github.io"
   description: "Enes Yakut - Physics graduate researching time-domain astrophysics, exoplanet transit photometry, high-energy variability, PINNs, and quantum field theory."
   open-graph: true
+  favicon: theme/orbit.svg
   navbar:
+    logo: theme/orbit.svg
+    logo-alt: "Enes Yakut home"
+    pinned: true
     left:
       - href: index.qmd
         text: Home
@@ -19,18 +24,9 @@ website:
         text: CV
       - href: notes/index.qmd
         text: Notes
-    right:
-      - icon: envelope
-        href: mailto:enessyakut@outlook.com
-        aria-label: Email
-      - icon: linkedin
-        href: https://www.linkedin.com/in/enesyakutt
-        aria-label: LinkedIn
-      - icon: github
-        href: https://github.com/enesykt
-        aria-label: GitHub
   page-footer:
     left: "© 2026 Enes Yakut"
+    center: "[Email](mailto:enessyakut@outlook.com) · [LinkedIn](https://www.linkedin.com/in/enesyakutt) · [GitHub](https://github.com/enesykt)"
     right: "Built with [Quarto](https://quarto.org/)"
 
 format:
@@ -40,4 +36,6 @@ format:
     toc: true
     html-math-method: katex
     smooth-scroll: true
-    include-in-header: seo-header.html
+    include-in-header:
+      - seo-header.html
+      - theme/color-mode.html

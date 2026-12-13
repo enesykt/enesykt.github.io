@@ -3,14 +3,19 @@ title: "Curriculum Vitae"
 subtitle: "Enes Yakut"
 ---
 
-📧 [enessyakut@outlook.com](mailto:enessyakut@outlook.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/enesyakutt) | 💻 [GitHub](https://github.com/enesykt)
+::: {.cv-contact}
+[<i class="bi bi-envelope" aria-hidden="true"></i> enessyakut@outlook.com](mailto:enessyakut@outlook.com)
+[<i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn](https://www.linkedin.com/in/enesyakutt)
+[<i class="bi bi-github" aria-hidden="true"></i> GitHub](https://github.com/enesykt)
+:::
 
 ---
 
 ## Education
 
 **Bachelor of Science in Physics** *(Sep. 2021 - June 2026)*  
-Ege University, İzmir, Turkey  
+Ege University, İzmir, Turkey
+
 * **CGPA:** 3.24 / 4.00
 * **Senior Thesis:** *Connectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices*
 
