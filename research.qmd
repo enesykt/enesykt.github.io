@@ -3,8 +3,6 @@ title: "Research & Projects"
 subtitle: "Astrophysics research, undergraduate thesis, and computational modeling"
 ---
 
-> 💬 *I am always happy to talk about any of the projects below, as well as broader topics like Quantum Field Theory (especially its mathematical foundations) and Physics-Informed Neural Networks. If you have questions or want to discuss ideas, feel free to email me at [enessyakut@outlook.com](mailto:enessyakut@outlook.com).*
-
 ## Astrophysics
 
 ::: {.research-card}
@@ -113,3 +111,5 @@ During my undergraduate studies, I spent roughly a year and a half working with 
 <span class="badge-tag">Curved Spacetime</span>
 <span class="badge-tag">Quantum Field Theory</span>
 :::
+
+> 💬 *I am always happy to talk about any of the projects below, as well as broader topics like Quantum Field Theory (especially its mathematical foundations) and Physics-Informed Neural Networks. If you have questions or want to discuss ideas, feel free to email me at [enessyakut@outlook.com](mailto:enessyakut@outlook.com).*

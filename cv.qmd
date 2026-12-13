@@ -1,6 +1,7 @@
 ---
 title: "Curriculum Vitae"
 subtitle: "Enes Yakut"
+body-classes: vita
 ---
 
 ::: {.cv-contact}
@@ -9,66 +10,82 @@ subtitle: "Enes Yakut"
 [<i class="bi bi-github" aria-hidden="true"></i> GitHub](https://github.com/enesykt)
 :::
 
----
-
 ## Education
 
-**Bachelor of Science in Physics** *(Sep. 2021 - June 2026)*  
+::: {.cv-entry}
+[Sep 2021 – Jun 2026]{.period}
+
+**Bachelor of Science in Physics**\
 Ege University, İzmir, Turkey
 
-* **CGPA:** 3.24 / 4.00
-* **Senior Thesis:** *Connectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices*
-
----
+* **CGPA** 3.24 / 4.00
+* **Senior thesis** *Connectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices*
+:::
 
 ## Research Experience
 
-**Search for Quasi-Periodic Oscillations in Gamma-Ray Bursts** *(Sep. 2026 - Present)*  
-*Supervisor: Prof. Ersin Göğüş (Sabancı University) - Remote*
+::: {.cv-entry}
+[Sep 2026 – Present]{.period}
 
-* Analyzing Fermi/GBM light curves across different time intervals and energy bands using Python and `Stingray`.
-* Modeling power spectra with power-law continua and Lorentzian profiles to characterize candidate QPO features.
-* Applying Gaussian Process modeling to characterize stochastic variability and test candidate QPO signals.
-* Investigating the energy dependence of candidate signals and comparing results with published studies.
+**Search for Quasi-Periodic Oscillations in Gamma-Ray Bursts**\
+*Supervisor: Prof. Ersin Göğüş (Sabancı University) · Remote*
 
-**Quasi-Periodic Oscillation Analysis of V1405 Cas Using TESS Photometry** *(Oct. 2025 - Present)*  
-*Supervisor: Prof. Ersin Göğüş (Sabancı University) - Remote*
+* Analyze Fermi/GBM light curves across time intervals and energy bands using Python and Stingray.
+* Fit power-law continua and Lorentzian profiles to power spectra to characterize candidate quasi-periodic oscillations (QPOs).
+* Use Gaussian processes to model stochastic variability and assess candidate QPO signals.
+* Investigate how candidate signals vary with energy and compare the results with published studies.
+:::
 
-* Studying quasi-periodic oscillations in V1405 Cas, a dwarf nova cataclysmic variable, using TESS photometry.
-* Identified two additional post-outburst TESS sectors, extending the temporal baseline for tracking variability across pre-outburst and post-outburst phases.
-* Fitting Gaussian and Lorentzian models to frequency-power spectra and estimating detection significance and upper limits.
+::: {.cv-entry}
+[Oct 2025 – Present]{.period}
 
-**Connectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices** *(Dec. 2025 - May 2026)*  
-*Supervisors: Prof. Alev Devrim Güçlü (İzmir Institute of Technology) & Asst. Prof. Emir Haliki (Ege University)*
+**Quasi-Periodic Oscillation Analysis of V1405 Cas Using TESS Photometry**\
+*Supervisor: Prof. Ersin Göğüş (Sabancı University) · Remote*
 
-* Conducted a theoretical and computational study of the connectivity condition in Nagaoka ferromagnetism for finite honeycomb lattices.
-* Constructed triangular and hexagonal honeycomb clusters with zigzag and armchair edge terminations.
-* Modeled the one-hole Hubbard limit as a connected state graph and applied breadth-first search (BFS) algorithms to evaluate state reachability under nearest-neighbor hopping.
+* Study quasi-periodic oscillations in the classical nova V1405 Cas using TESS photometry.
+* Identified two additional post-outburst TESS sectors, extending the time span available for comparing variability before and after the outburst.
+* Fit Gaussian and Lorentzian profiles to power spectra, assess detection significance and estimate upper limits.
+:::
 
-**Exoplanet Light Curve Formation and Calibration with TESS Photometry** *(Jan. 2024 - Present)*  
-*Supervisor: Asst. Prof. Tansu Daylan (Washington University in St. Louis) - Remote (@AstroMusers)*
+::: {.cv-entry}
+[Dec 2025 – May 2026]{.period}
 
-* Processing TESS-SPOC and QLP light curves in Python for data cleaning, detrending, normalization, and transit extraction.
-* Running Box Least Squares (BLS) periodogram analyses to recover orbital periods, transit durations, and transit depths.
-* Validating recovered parameters against ExoFOP-TESS and literature values, identifying discrepancies caused by noise, detrending choices, and period aliases.
-* Calculating expected timing precision from finite light-curve baselines for an upcoming publication.
+**Connectivity Conditions for Nagaoka Ferromagnetism in Honeycomb Lattices**\
+*Supervisors: Prof. Alev Devrim Güçlü (İzmir Institute of Technology) and Asst. Prof. Emir Haliki (Ege University)*
 
----
+* Investigated the connectivity condition for Nagaoka ferromagnetism in finite honeycomb lattices using theoretical and computational methods.
+* Constructed triangular and hexagonal honeycomb clusters with zigzag and armchair edges.
+* Represented configurations of the one-hole Hubbard model as a graph and used breadth-first search (BFS) to test reachability under nearest-neighbor hopping.
+:::
+
+::: {.cv-entry}
+[Jan 2024 – Present]{.period}
+
+**Exoplanet Light Curve Formation and Calibration with TESS Photometry**\
+*Supervisor: Asst. Prof. Tansu Daylan (Washington University in St. Louis) · Remote (@AstroMusers)*
+
+* Clean, detrend and normalize TESS-SPOC and QLP light curves in Python to extract transits.
+* Use box least squares (BLS) periodograms to recover orbital periods, transit durations and transit depths.
+* Compare recovered parameters with ExoFOP-TESS and published values to identify discrepancies due to noise, detrending choices and period aliases.
+* Estimate the timing precision achievable with finite light-curve baselines for a manuscript in preparation.
+:::
 
 ## Internships
 
-**Undergraduate Research Intern** *(Aug. 2025 - Sep. 2025)*  
+::: {.cv-entry}
+[Aug 2025 – Sep 2025]{.period}
+
+**Undergraduate Research Intern**\
 *İzmir Institute of Technology (IZTECH)*
 
-* **Topic:** Graphene Quantum Dots - Tight-Binding
-* Built and solved tight-binding models starting from a six-site ring up to finite hexagonal and triangular flakes with zigzag and armchair edges.
-* Computed energy spectra, site-resolved densities, and density of states (DOS), extending the model to next-nearest-neighbor coupling to study symmetry breaking and edge states.
-
----
+* **Topic** Tight-binding modeling of graphene quantum dots
+* Built and solved tight-binding models for a six-site ring and finite hexagonal and triangular flakes with zigzag and armchair edges.
+* Computed energy spectra, site-resolved densities and the density of states (DOS).
+* Extended the model to include next-nearest-neighbor hopping to study symmetry breaking and edge states.
+:::
 
 ## Technical Skills
 
-* **Programming & Data Analysis:** Python (`NumPy`, `SciPy`, `Matplotlib`, `Astropy`, `Lightkurve`, `Stingray`), Git, LaTeX
-* **Methods:** Photometric time-series analysis, Box Least Squares (BLS), power spectral modeling, Gaussian Processes, Physics-Informed Neural Networks (PINNs), tight-binding simulations, graph traversal algorithms (BFS)
-* **Astrophysical Datasets:** TESS (SPOC, QLP), Fermi/GBM, ExoFOP
-
+* **Programming and data analysis** Python (NumPy, SciPy, Matplotlib, Astropy, Lightkurve, Stingray), Git, LaTeX
+* **Methods** Photometric time-series analysis, box least squares (BLS), power spectral modeling, Gaussian processes, physics-informed neural networks (PINNs), tight-binding simulations, breadth-first search (BFS)
+* **Astrophysical data sources** TESS (SPOC, QLP), Fermi/GBM, ExoFOP
