@@ -30,12 +30,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../theme/orbit.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-listing/list.min.js"></script>
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-d31a0c91b01e363be7b7a36e602e2c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -128,6 +128,36 @@ ul.task-list li input[type="checkbox"] {
 }
 </script>
 
+<script>
+(() => {
+  const root = document.documentElement;
+  const system = window.matchMedia('(prefers-color-scheme: dark)');
+  let stored;
+  try { stored = localStorage.getItem('ey-appearance'); } catch {}
+  function apply(dark) {
+    root.dataset.appearance = dark ? 'dark' : 'light';
+    const button = document.getElementById('appearance');
+    if (!button) return;
+    button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    button.title = button.getAttribute('aria-label');
+    button.innerHTML = '<i aria-hidden="true" class="bi bi-' + (dark ? 'sun' : 'moon') + '"></i>';
+  }
+  apply(stored ? stored === 'dark' : system.matches);
+  system.addEventListener('change', e => { if (!stored) apply(e.matches); });
+  document.addEventListener('DOMContentLoaded', () => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.id = 'appearance';
+    document.querySelector('.navbar-container').append(button);
+    apply(root.dataset.appearance === 'dark');
+    button.addEventListener('click', () => {
+      stored = root.dataset.appearance === 'dark' ? 'light' : 'dark';
+      apply(stored === 'dark');
+      try { localStorage.setItem('ey-appearance', stored); } catch {}
+    });
+  });
+})();
+</script>
 
   <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
   <script>document.addEventListener("DOMContentLoaded", function () {
@@ -186,6 +216,10 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../theme/orbit.svg" alt="Enes Yakut home" class="navbar-logo light-content">
+    <img src="../theme/orbit.svg" alt="Enes Yakut home" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Enes Yakut</span>
     </a>
@@ -210,23 +244,6 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link active" href="../notes/index.html" aria-current="page"> 
 <span class="menu-text">Notes</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:enessyakut@outlook.com"> <i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/enesyakutt"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/enesykt"> <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -272,7 +289,7 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="QXN0cm9waHlzaWNzJTJDVGltZS1TZXJpZXMlMkNOb3Rlcw==" data-listing-date-sort="1793739600000" data-listing-file-modified-sort="1793891420285" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="172">
+<div class="quarto-post image-right" data-index="0" data-categories="QXN0cm9waHlzaWNzJTJDVGltZS1TZXJpZXMlMkNOb3Rlcw==" data-listing-date-sort="1793739600000" data-listing-file-modified-sort="1797176193565" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="172">
 <div class="thumbnail"><a href="../notes/power-spectra-and-lorentzians/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
@@ -794,8 +811,8 @@ Enes Yakut
 <p>© 2026 Enes Yakut</p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+<p><a href="mailto:enessyakut@outlook.com">Email</a> · <a href="https://www.linkedin.com/in/enesyakutt">LinkedIn</a> · <a href="https://github.com/enesykt">GitHub</a></p>
+</div>
     <div class="nav-footer-right">
 <p>Built with <a href="https://quarto.org/">Quarto</a></p>
 </div>
