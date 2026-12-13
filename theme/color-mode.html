@@ -1,0 +1,30 @@
+<script>
+(() => {
+  const root = document.documentElement;
+  const system = window.matchMedia('(prefers-color-scheme: dark)');
+  let stored;
+  try { stored = localStorage.getItem('ey-appearance'); } catch {}
+  function apply(dark) {
+    root.dataset.appearance = dark ? 'dark' : 'light';
+    const button = document.getElementById('appearance');
+    if (!button) return;
+    button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    button.title = button.getAttribute('aria-label');
+    button.innerHTML = '<i aria-hidden="true" class="bi bi-' + (dark ? 'sun' : 'moon') + '"></i>';
+  }
+  apply(stored ? stored === 'dark' : system.matches);
+  system.addEventListener('change', e => { if (!stored) apply(e.matches); });
+  document.addEventListener('DOMContentLoaded', () => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.id = 'appearance';
+    document.querySelector('.navbar-container').append(button);
+    apply(root.dataset.appearance === 'dark');
+    button.addEventListener('click', () => {
+      stored = root.dataset.appearance === 'dark' ? 'light' : 'dark';
+      apply(stored === 'dark');
+      try { localStorage.setItem('ey-appearance', stored); } catch {}
+    });
+  });
+})();
+</script>
